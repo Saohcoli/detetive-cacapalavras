@@ -1,0 +1,59 @@
+CREATE TABLE IF NOT EXISTS classes (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  code TEXT NOT NULL UNIQUE,
+  color TEXT NOT NULL DEFAULT '#ffd166',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS app_users (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  username TEXT NOT NULL UNIQUE,
+  password_hash TEXT NOT NULL,
+  role TEXT NOT NULL CHECK (role IN ('admin', 'student')),
+  class_id TEXT NULL REFERENCES classes(id) ON DELETE SET NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS challenge_sets (
+  id TEXT PRIMARY KEY,
+  title TEXT NOT NULL,
+  description TEXT NOT NULL DEFAULT '',
+  theme TEXT NOT NULL DEFAULT 'A Jornada do Computador',
+  intro TEXT NOT NULL DEFAULT '',
+  max_words_per_game INTEGER NOT NULL DEFAULT 8,
+  is_active BOOLEAN NOT NULL DEFAULT TRUE,
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS challenges (
+  id TEXT PRIMARY KEY,
+  challenge_set_id TEXT NOT NULL REFERENCES challenge_sets(id) ON DELETE CASCADE,
+  word TEXT NOT NULL,
+  category TEXT NOT NULL DEFAULT 'Geral',
+  hint_primary TEXT NOT NULL DEFAULT '',
+  hint_secondary TEXT NOT NULL DEFAULT '',
+  hint_tertiary TEXT NOT NULL DEFAULT '',
+  explanation TEXT NOT NULL DEFAULT '',
+  weight INTEGER NOT NULL DEFAULT 10,
+  sort_order INTEGER NOT NULL DEFAULT 0,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS game_results (
+  id TEXT PRIMARY KEY,
+  user_id TEXT NOT NULL REFERENCES app_users(id) ON DELETE CASCADE,
+  class_id TEXT NULL REFERENCES classes(id) ON DELETE SET NULL,
+  challenge_set_id TEXT NULL REFERENCES challenge_sets(id) ON DELETE SET NULL,
+  student_name TEXT NOT NULL,
+  username TEXT NOT NULL,
+  score INTEGER NOT NULL DEFAULT 0,
+  time_seconds INTEGER NOT NULL DEFAULT 0,
+  hits INTEGER NOT NULL DEFAULT 0,
+  mistakes INTEGER NOT NULL DEFAULT 0,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);

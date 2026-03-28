@@ -1,0 +1,102 @@
+{
+  "theme": "A Jornada do Computador",
+  "maxWordsPerGame": 8,
+  "items": [
+    {
+      "id": "w1",
+      "word": "BABBAGE",
+      "category": "História",
+      "trueClue": "Visionário do século XIX que idealizou uma máquina programável.",
+      "falseClue": "Criador do primeiro smartphone com inteligência artificial.",
+      "fact": "Charles Babbage idealizou o Motor Analítico, base conceitual dos computadores modernos."
+    },
+    {
+      "id": "w2",
+      "word": "ENIAC",
+      "category": "História",
+      "trueClue": "Computador eletrônico gigantesco criado em 1945.",
+      "falseClue": "Primeiro computador de bolso da história.",
+      "fact": "O ENIAC pesava cerca de 27 toneladas e usava milhares de válvulas."
+    },
+    {
+      "id": "w3",
+      "word": "MEMORIA",
+      "category": "Fundamentos",
+      "trueClue": "Parte do computador que guarda dados e instruções.",
+      "falseClue": "Peça usada apenas para ligar o monitor.",
+      "fact": "Memória é um dos fundamentos presentes desde a ideia do Motor Analítico."
+    },
+    {
+      "id": "w4",
+      "word": "CONTROLE",
+      "category": "Fundamentos",
+      "trueClue": "Elemento responsável por coordenar a execução das operações.",
+      "falseClue": "Item usado somente para aumentar o brilho da tela.",
+      "fact": "Controle é um princípio básico que organiza o funcionamento do sistema."
+    },
+    {
+      "id": "w5",
+      "word": "VALVULAS",
+      "category": "Gerações",
+      "trueClue": "Tecnologia usada na 1ª geração dos computadores.",
+      "falseClue": "Tipo de aplicativo para jogar online.",
+      "fact": "As válvulas a vácuo consumiam muita energia e ocupavam muito espaço."
+    },
+    {
+      "id": "w6",
+      "word": "TRANSISTOR",
+      "category": "Gerações",
+      "trueClue": "Componente que substituiu as válvulas na 2ª geração.",
+      "falseClue": "Nome do navegador usado no ENIAC.",
+      "fact": "Os transistores tornaram os computadores menores, mais rápidos e mais confiáveis."
+    },
+    {
+      "id": "w7",
+      "word": "FORTRAN",
+      "category": "Linguagens",
+      "trueClue": "Linguagem que surgiu na 2ª geração dos computadores.",
+      "falseClue": "Rede social criada para cientistas dos anos 1950.",
+      "fact": "Fortran foi importante para cálculos científicos."
+    },
+    {
+      "id": "w8",
+      "word": "COBOL",
+      "category": "Linguagens",
+      "trueClue": "Linguagem muito usada em negócios e administração.",
+      "falseClue": "Nome de um robô espião da era digital.",
+      "fact": "COBOL marcou a evolução da computação corporativa."
+    },
+    {
+      "id": "w9",
+      "word": "MICROPROCESSADOR",
+      "category": "Evolução",
+      "trueClue": "Componente que popularizou o computador pessoal.",
+      "falseClue": "Capa protetora usada para guardar disquetes.",
+      "fact": "O microprocessador colocou o computador nas mãos de pessoas comuns."
+    },
+    {
+      "id": "w10",
+      "word": "NUVEM",
+      "category": "Futuro",
+      "trueClue": "Modelo que permite acessar poder computacional pela internet.",
+      "falseClue": "Peça física instalada dentro do gabinete.",
+      "fact": "Computação em nuvem permite acessar recursos de qualquer lugar."
+    },
+    {
+      "id": "w11",
+      "word": "INTELIGENCIA",
+      "category": "Futuro",
+      "trueClue": "Capacidade das máquinas de aprender, criar e decidir.",
+      "falseClue": "Marca de impressora usada nos anos 1940.",
+      "fact": "A inteligência artificial é uma das marcas da 5ª geração."
+    },
+    {
+      "id": "w12",
+      "word": "CONECTIVIDADE",
+      "category": "Impacto",
+      "trueClue": "Integração de pessoas e sistemas por redes.",
+      "falseClue": "Nome de uma peça da placa-mãe.",
+      "fact": "A conectividade tornou a comunicação global mais rápida e instantânea."
+    }
+  ]
+}

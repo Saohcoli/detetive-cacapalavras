@@ -2,8 +2,8 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
 export default function LoginPage({ apiUrl, onLogin }) {
-  const [username, setUsername] = useState("aluno");
-  const [password, setPassword] = useState("123456");
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const navigate = useNavigate();
 
@@ -51,11 +51,11 @@ export default function LoginPage({ apiUrl, onLogin }) {
           {error && <div className="error-box">{error}</div>}
           <button className="primary-button">Entrar na missão</button>
         </form>
-        <div className="tip-box">
+        {/* <div className="tip-box">
           <strong>Aluno teste:</strong> aluno / 123456<br />
           <strong>Professor:</strong> professor / 123456<br />
           <strong>Outros alunos:</strong> alice / 123456 • bruno / 123456
-        </div>
+        </div> */}
       </section>
     </main>
   );

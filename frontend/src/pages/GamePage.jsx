@@ -209,7 +209,7 @@ export default function GamePage({ apiUrl }) {
                   <WordCard
                     key={item.id}
                     value={item.mixed}
-                    selected={selectedId === item.id}
+                    selected={false}
                     solved={!!answers[item.id]}
                     onClick={() => tryWord(item.id)}
                   />
